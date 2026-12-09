@@ -14,7 +14,7 @@
         "doctrine/orm": "^2.8",
         "lexik/jwt-authentication-bundle": "^2.10",
         "nelmio/cors-bundle": "^2.1",
-        "nesbot/carbon": "^2.43",
+        "nesbot/carbon": "^3.0",
         "phpdocumentor/reflection-docblock": "^5.2",
         "stof/doctrine-extensions-bundle": "^1.5",
         "symfony/asset": "5.2.*",
